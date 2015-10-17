@@ -1,4 +1,6 @@
 # Welcome to the php_i_examples wiki!
+**Cool, thanks guys. Great job. I'm still getting used to working with GitHub. -- Mike
+
 **THANKS Andrew!!!  Good going
 Fixed the problem with M8ex4.php based on Mike's suggestion.  I've posted the fix and it now works perfectly.  You guys are AWESOME!!! -- doug
 
