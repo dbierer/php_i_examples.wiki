@@ -1,4 +1,6 @@
 # Welcome to the php_i_examples wiki!
+**THANKS Andrew!!!  Good going
+Fixed the problem with M8ex4.php based on Mike's suggestion.  I've posted the fix and it now works perfectly.  You guys are AWESOME!!! -- doug
 
 **I took the initiative to create this first page because of Mike's comment pertaining to the fact that there is no official channel of communication for the members of this class.  So there you go, Mike!**
 
