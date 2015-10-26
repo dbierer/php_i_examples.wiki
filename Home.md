@@ -1,4 +1,6 @@
 # Welcome to the php_i_examples wiki!
+** Hello guys.  I decided to add MySQLi support to my session app.  Also, I added basic server-side filtering on the login form.  Thus, I think that I have covered all major elements that were mentioned in our class.  Feedback is always welcome.  Cheers,  -- Andrew
+
 ** Nice.  So what is our next challenge, guys ? -- Andrew
 
 **Cool, thanks guys. Great job. I'm still getting used to working with GitHub. -- Mike
